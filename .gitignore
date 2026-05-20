@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS-specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large model binaries (too large for standard git, consider Git LFS)
+Model_And_Web/model_*.pkl
+
+# Large datasets (too large for standard git, consider Git LFS)
+Data/
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Streamlit config/credentials/secrets
+.streamlit/config.toml
+.streamlit/secrets.toml
